@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# JetBrains IDEs (.idea)
+.idea/
+*.iml
+*.iws
+
+# Build
+out/
+*.class
